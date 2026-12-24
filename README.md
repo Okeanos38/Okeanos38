@@ -7,7 +7,7 @@ I build web and mobile products end to end, from the database schema to the last
 
 ## Recent work
 
-- **E-commerce platform (solo, Next.js + TypeScript + Prisma):** user accounts, cart, payments via iyzico and bank transfer, order tracking, returns, an admin panel and scheduled jobs such as abandoned-cart emails. 340+ Vitest tests and a GitHub Actions pipeline that runs type checks, tests, a dependency audit and the build on every change.
+- **E-commerce platform (solo, Next.js + TypeScript + Prisma):** user accounts, cart, payments via iyzico and bank transfer, order tracking, returns, an admin panel and scheduled jobs that settle unfinished card payments. 340+ Vitest tests and a GitHub Actions pipeline that runs type checks, tests, a dependency audit and the build on every change.
 - **[akcaypinarperde.com.tr](https://akcaypinarperde.com.tr):** corporate website and admin panel with Next.js App Router, SSR, Prisma and MySQL; JWT admin auth, file uploads with Vercel Blob, local SEO with JSON-LD, end-to-end tests with Vitest and Playwright.
 - **Lumolead (at Kodegon):** built the Next.js / Tailwind CSS front end of an AI-powered leadership development platform used by organizations such as ABB, BCG and Insider, end to end from Figma designs.
 - **L'Oréal ContentPRO (at Kodegon):** supported the development team of a global content creator platform on React / TypeScript front-end work.
